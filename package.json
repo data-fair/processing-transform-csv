@@ -29,7 +29,7 @@
     "data-fair-processings-plugin"
   ],
   "dependencies": {
-    "csv-parse": "^5.6.0",
+    "csv-parse": "^7.0.2",
     "csv-stringify": "^6.5.2",
     "form-data": "^4.0.4",
     "fs-extra": "^11.2.0",
